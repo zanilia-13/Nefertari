@@ -3,7 +3,7 @@ proxies:
   server: id-awandata001.gosni.web.id
   port: 443
   type: vmess
-  uuid: 90b7f668-1915-5e80-8eae-1e7f8ec3adc8
+  uuid: 3cd42292-0d17-4bd3-bf96-c7ee76c4748c
   alterId: 0
   cipher: auto
   tls: true
@@ -20,7 +20,7 @@ proxies:
   server: support.zoom.us
   port: 443
   type: vmess
-  uuid: 90b7f668-1915-5e80-8eae-1e7f8ec3adc8
+  uuid: 3cd42292-0d17-4bd3-bf96-c7ee76c4748c
   alterId: 0
   cipher: auto
   tls: true
@@ -33,11 +33,11 @@ proxies:
       Host: support.zoom.us.id-awandata001.beritanect.click
   udp: true
   
-- name: WhatsApp 
+- name: Axis WhatsApp 
   server: id-awandata001.gosni.web.id
   port: 443
   type: vmess
-  uuid: 90b7f668-1915-5e80-8eae-1e7f8ec3adc8
+  uuid: 3cd42292-0d17-4bd3-bf96-c7ee76c4748c
   alterId: 0
   cipher: auto
   tls: true
@@ -54,7 +54,7 @@ proxies:
   server: investors.spotify.com
   port: 443
   type: vmess
-  uuid: 90b7f668-1915-5e80-8eae-1e7f8ec3adc8
+  uuid: 3cd42292-0d17-4bd3-bf96-c7ee76c4748c
   alterId: 0
   cipher: auto
   tls: true
@@ -71,7 +71,7 @@ proxies:
   server: support-id.catchplay.com
   port: 443
   type: vmess
-  uuid: 90b7f668-1915-5e80-8eae-1e7f8ec3adc8
+  uuid: 3cd42292-0d17-4bd3-bf96-c7ee76c4748c
   alterId: 0
   cipher: auto
   tls: true
@@ -88,7 +88,7 @@ proxies:
   server: ir.huya.com
   port: 443
   type: vmess
-  uuid: 90b7f668-1915-5e80-8eae-1e7f8ec3adc8
+  uuid: 3cd42292-0d17-4bd3-bf96-c7ee76c4748c
   alterId: 0
   cipher: auto
   tls: true
@@ -101,11 +101,11 @@ proxies:
       Host: id-awandata001.gosni.web.id
   udp: true
 
-- name: tsel iped gosni
+- name: Telkomsel ilped
   server: 104.18.9.196
   port: 443
   type: vmess
-  uuid: 90b7f668-1915-5e80-8eae-1e7f8ec3adc8
+  uuid: 3cd42292-0d17-4bd3-bf96-c7ee76c4748c
   alterId: 0
   cipher: auto
   tls: true
@@ -118,11 +118,11 @@ proxies:
       Host: id-awandata001.gosni.web.id
   udp: true
 
-- name: tsel iped berita
+- name: Telkomsel Ilmu Pedia
   server: 104.18.9.196
   port: 443
   type: vmess
-  uuid: 90b7f668-1915-5e80-8eae-1e7f8ec3adc8
+  uuid: 3cd42292-0d17-4bd3-bf96-c7ee76c4748c
   alterId: 0
   cipher: auto
   tls: true
