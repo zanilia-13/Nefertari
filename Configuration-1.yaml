@@ -1,7 +1,7 @@
 proxy-providers:
   vpn-dari-github:
     type: http
-    url: https://raw.githubusercontent.com/zanilia-13/Banjaran/refs/heads/main/Akun-Server.yaml
+    url: https://raw.githubusercontent.com/zanilia-13/Nefertari/refs/heads/main/Akun-Server.yaml
     path: ./proxies/Akun-Server
     interval: 3600
     health-check:
